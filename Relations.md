@@ -8,7 +8,7 @@ They takes next arguments:
 - `foreign` - name of foreign key - optional; by default use singularized table name + "_id"
 - `primary` - primary field name - optional;  by default it uses default primary field of class.
 
-has_and_belongs_to_many also accepts next 2 arguments and use regular arguments silghtly in another way:
+has_and_belongs_to_many also accepts next 2 arguments and use regular arguments slightly in another way:
 - `join_table` - join table name; be default relation table names in alphabetic order joined by underscore is used
 - `join_foreign` - foreign key for current model (left foreign key of join table)
 - `foreign` - used as right foreign key
@@ -22,7 +22,7 @@ All relation macroses provide next methods:
 - `#remove_{{relation_name}}` - removes given object from relation
 - `#add_{{relation_name}}` - adds given object to relation or builds it from has and adds
 
-This allows dynamically adds objects to relations with automacially settting foreign id:
+This allows dynamically adds objects to relations with automatically setting foreign id:
 
 ```crystal
 contact = Contact.all.find!
