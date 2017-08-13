@@ -5,5 +5,8 @@ There are next macroses for defining callbacks:
 - `after_create`
 - `after_initialize`
 - `before_destroy`
+- `after_destroy`
+- `before_validation`
+- `after_validation`
 
 They accept method names.
