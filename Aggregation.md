@@ -47,8 +47,8 @@ Contact.all.group(:gender).group_min(:age, Int32)
 #### Group Avg
 
 ```crystal
-Contact.all.avg(:age, Float64) # mysql specific
-Contact.all.avg(:age, PG::Numeric) # Postgres specific
+Contact.all.group(:gender).group_avg(:age, Float64) # mysql specific
+Contact.all.group(:gender).group_avg(:age, PG::Numeric) # Postgres specific
 ```
 
 #### Group Sum
