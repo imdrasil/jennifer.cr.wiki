@@ -10,3 +10,5 @@ There are next macroses for defining callbacks:
 - `after_validation`
 
 They accept method names.
+
+Raising `::Jennifer::Skip` inside of any before callback stops current action from being processed. 
