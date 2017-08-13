@@ -7,4 +7,4 @@ For validation purposes is used [accord](https://github.com/neovintage/accord) s
 - `validates_length(field, **options)` - check `@{{field}}` size; allowed options are: `:in`, `:is`, `:maximum`, `:minimum`
 - `validates_uniqueness(field)` - check if `@{{field}}` is unique
 
-If record is not valid it will not be saved.
+Methods `#save!` and `#create!` will raise an exception if at validation fails. `#save` will return true\false representing object saving.
