@@ -30,4 +30,4 @@ end
 
 Subclass extends superclass definition with new fields and use string fild `type` to indentify itself.
 
-> Now `Profile.all` will return objects of `Profile` class not taking into account `type` field and will raise exception of even zomby process if superclass doesn't override `::field_count`.
+> Now `Profile.all` will return objects of `Profile` class not taking into account `type` field.
