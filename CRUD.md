@@ -52,13 +52,30 @@ Will not trigger any callback.
 
 #### Destroy
 
-To destroy object use `#delete` (is called without callback) or `#destroy`. To destroy several objects by their ids use class method:
+To destroy object use `#delete` (is called without callbacks) or `#destroy`. To destroy several objects by their ids use class method:
 
 ```crystal
 ids = [1, 20, 18]
 Contact.destroy(ids)
 Address.delete(1)
 Country.delete(1,2,3)
+```
+
+To stop deleting from a callback just add some error:
+
+```crystal
+class MyModel < Jennifer::Model::Base
+  mapping(
+  # ...
+  )
+  before_destroy :check
+
+  def check
+    if some_field > 10
+     errors.add(:some_field, "Can't be deleted")
+    end
+  end
+end
 ```
 
 ##### Truncation
