@@ -18,6 +18,8 @@
 
 [[Query DSL]]
 
+[[Eager loading]]
+
 [[Pagination and Ordering]]
 
 [[Model. Scopes]]
