@@ -50,6 +50,13 @@ Contact.all.update(age: 1, name: "Wonder")
 
 Will not trigger any callback.
 
+Also relative modification allowed as well:
+
+```crystal
+# UPDATE contacts SET age = age + 2 WHERE id = 12
+Contact.where { _id == 12 }.increment(age: 2)
+```
+
 #### Destroy
 
 To destroy object use `#delete` (is called without callbacks) or `#destroy`. To destroy several objects by their ids use class method:
